@@ -1,0 +1,5 @@
+# Coverage report
+.coverage
+
+# Editor settings
+.zed/
